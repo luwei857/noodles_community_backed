@@ -1,6 +1,6 @@
-package com.noodles.community.interfaces.common.exception;
+package com.noodles.community.adapter.web.exception;
 
-import com.noodles.community.interfaces.common.response.Result;
+import com.noodles.community.common.response.Result;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.validation.BindException;
 import org.springframework.validation.FieldError;
