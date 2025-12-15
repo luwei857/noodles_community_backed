@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 package com.noodles.community.domain.user.service;
 
 import com.noodles.community.domain.user.entity.User;
@@ -65,3 +66,8 @@ public class UserDomainService {
     }
 
 }
+=======
+public class UserDomainService {
+    
+}
+>>>>>>> 77808ed8390b048f73f16872ba383d3fb32ae39a

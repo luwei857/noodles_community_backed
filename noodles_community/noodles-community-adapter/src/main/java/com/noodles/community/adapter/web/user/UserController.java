@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 package com.noodles.community.adapter.web.user;
 
 import com.noodles.community.application.user.command.CreateUserCommand;
@@ -49,3 +50,8 @@ public class UserController {
     }
 
 }
+=======
+public class UserController {
+    
+}
+>>>>>>> 77808ed8390b048f73f16872ba383d3fb32ae39a

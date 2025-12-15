@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 package com.noodles.community.infrastructure.persistence.po;
 
 import com.baomidou.mybatisplus.annotation.*;
@@ -70,3 +71,8 @@ public class UserPO {
     private LocalDateTime updateTime;
 
 }
+=======
+public class UserPO {
+    
+}
+>>>>>>> 77808ed8390b048f73f16872ba383d3fb32ae39a
